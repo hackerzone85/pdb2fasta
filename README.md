@@ -1,6 +1,6 @@
 # pdb2fasta (Rust)
 
-Rust implementation of the classic **pdb2fasta.py** script by Chengxin Zhang.
+Rust implementation of the classic [**pdb2fasta.py**](https://github.com/kad-ecoli/python_scripts/blob/master/pdb2fasta.py) script by [**Chengxin Zhang**](https://github.com/kad-ecoli).
 
 This tool converts **PDB structure files into FASTA sequences**.
 
