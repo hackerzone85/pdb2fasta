@@ -1,0 +1,9 @@
+target/
+**/*.rs.bk
+Cargo.lock
+*.pdb
+*.fasta
+*.gz
+*.tar.gz
+.DS_Store
+
