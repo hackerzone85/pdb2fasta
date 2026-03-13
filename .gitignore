@@ -1,9 +1,14 @@
 target/
 **/*.rs.bk
 Cargo.lock
+
+# ignore large structure files
 *.pdb
 *.fasta
 *.gz
 *.tar.gz
-.DS_Store
 
+# allow test PDB files
+!test_data/*.pdb
+
+.DS_Store
